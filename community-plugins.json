@@ -82556,5 +82556,12 @@
     "author": "wkm",
     "description": "Edit paragraphs and tables with one formatting toolbar. Apply text and background colors, manage multiline checklists, and drag rows and columns. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wkmcyz/obsidian-conf-doc"
-  }
+  },
+  {
+  "id": "omnisync",
+  "name": "OmniSync",
+  "author": "Raju Waghmare",
+  "description": "All-in-one sync: Google Drive (with E2EE and full plugins/themes sync) plus automatic Desktop Git backup.",
+  "repo": "Rajuwaghmare92/omnisync"
+}
 ]
